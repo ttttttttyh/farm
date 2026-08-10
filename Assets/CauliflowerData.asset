@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ebc03ee32d5e0e4e9cb62d005074820, type: 3}
+  m_Name: CauliflowerData
+  m_EditorClassIdentifier: 
+  seedName: Cauliflower
+  price: 6
+  icon: {fileID: -792202422, guid: fd898fa6954126c43b0d151540debd78, type: 3}
+  growthSprites:
+  - {fileID: 21300000, guid: b884f3678c0915949a6f0d2f2c995259, type: 3}
+  - {fileID: 1758385635, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 761197740, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: -1104260203, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 1548200111, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: -1656601900, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  growthStageDays: 01000000020000000300000005000000070000000a000000
+  growDays: 10
+  crop: {fileID: 11400000, guid: 7032bb873ea782347b52dce3933415f6, type: 2}
+  suitableSeason: Spring,Summer
+  nutritionValue: Rich in dietary fiber, vitamin C, and various minerals, it is low
+    in calories yet nutrient-dense, and offers benefits such as antioxidant properties,
+    support for blood sugar management, and improved digestion.
+  recommendedRecipe: Stir-Fried Cauliflower

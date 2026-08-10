@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ebc03ee32d5e0e4e9cb62d005074820, type: 3}
+  m_Name: PotatoData
+  m_EditorClassIdentifier: 
+  seedName: Potato
+  price: 8
+  icon: {fileID: 21300000, guid: 67d1e8fadfb75a54e876525c23d3238e, type: 3}
+  growthSprites:
+  - {fileID: 21300000, guid: b884f3678c0915949a6f0d2f2c995259, type: 3}
+  - {fileID: 21300000, guid: 67f218be00a9bff4cb90c0cbd4b6f414, type: 3}
+  - {fileID: 21300000, guid: 29f1846c2e90e354b968d529166f727e, type: 3}
+  - {fileID: 21300000, guid: fefcd6650233bd04d913b2467b40f3a4, type: 3}
+  - {fileID: 21300000, guid: 581be091c3751794bb08891a575b560d, type: 3}
+  growthStageDays: 0100000002000000040000000600000007000000
+  growDays: 7
+  crop: {fileID: 11400000, guid: 025b7b3a610ee0d418bedb2d30af6a49, type: 2}
+  suitableSeason: Spring, Fall
+  nutritionValue: Rich in vitamin C, lycopene, dietary fiber, and other nutrients,
+    it offers antioxidant benefits, helps protect cardiovascular health, and aids
+    digestion.
+  recommendedRecipe: Braised Beef Brisket with Tomatoes

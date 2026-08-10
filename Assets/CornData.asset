@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ebc03ee32d5e0e4e9cb62d005074820, type: 3}
+  m_Name: CornData
+  m_EditorClassIdentifier: 
+  seedName: Core
+  price: 6
+  icon: {fileID: 947890407, guid: fd898fa6954126c43b0d151540debd78, type: 3}
+  growthSprites:
+  - {fileID: 21300000, guid: b884f3678c0915949a6f0d2f2c995259, type: 3}
+  - {fileID: 1122755512, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 1062493991, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 2066270838, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 1847785504, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 582791720, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  growthStageDays: 01000000020000000400000006000000080000000a000000
+  growDays: 10
+  crop: {fileID: 11400000, guid: b47515993ddca784bb1968db6bdaa0e7, type: 2}
+  suitableSeason: Spring,Summer
+  nutritionValue: Rich in dietary fiber, B vitamins, vitamin E, and minerals, it
+    helps promote digestion, protect eyesight, provide antioxidant benefits, and
+    regulate blood sugar and blood pressure.
+  recommendedRecipe: Corn and Pork Rib Soup

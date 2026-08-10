@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ebc03ee32d5e0e4e9cb62d005074820, type: 3}
+  m_Name: EggplantData
+  m_EditorClassIdentifier: 
+  seedName: Eggplant
+  price: 6
+  icon: {fileID: 21300000, guid: 41f7f4887702e76408e3fd9e2f3975fc, type: 3}
+  growthSprites:
+  - {fileID: 21300000, guid: b884f3678c0915949a6f0d2f2c995259, type: 3}
+  - {fileID: 7968105, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 1372480812, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: 91942336, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: -1632058337, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  - {fileID: -1885752649, guid: 80cf443ac6db9b1459efde9d724ad5f7, type: 3}
+  growthStageDays: 010000000200000003000000040000000600000007000000
+  growDays: 7
+  crop: {fileID: 11400000, guid: 9d6945ee223282e4889158ef31604528, type: 2}
+  suitableSeason: Spring, Fall
+  nutritionValue: Rich in vitamin P, anthocyanins, potassium, and various antioxidants,
+    it helps protect the cardiovascular system, aid digestion, and regulate blood
+    pressure.
+  recommendedRecipe: Stir-Fried Eggplant
